@@ -49,6 +49,7 @@ Proxies that sit between your app and the providers. They see every request, so 
 - [LiteLLM](https://github.com/BerriAI/litellm) - Open-source gateway for 100+ providers with [spend tracking](https://docs.litellm.ai/docs/proxy/cost_tracking) and [budgets](https://docs.litellm.ai/docs/proxy/users) per key, user and team.
 - [OpenRouter](https://openrouter.ai) - Hosted router across many model providers, with credit limits per key and per-request cost.
 - [Portkey](https://github.com/Portkey-AI/gateway) - Open-source gateway; the hosted product adds [budget limits](https://docs.portkey.ai/docs/product/enterprise-offering/budget-limits).
+- [Teapot Router](https://teapotrouter.com/zh/docs/api-keys) - Independent paid gateway with optional cumulative limits per API key and request-level token and charge records for traffic routed through its service.
 
 ## LLM monitoring with cost tracking
 
