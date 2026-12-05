@@ -28,6 +28,7 @@ The source data. Everything else in this list builds on these or on request-leve
 
 - [Anthropic Usage and Cost Analytics API](https://platform.claude.com/docs/en/manage-claude/usage-cost-analytics-api) - Token usage and cost for a Claude Console or Claude Enterprise organization, by model, workspace, API key and user.
 - [Claude Code Analytics API](https://platform.claude.com/docs/en/manage-claude/claude-code-analytics-api) - Admin API for an organization's Claude Code usage and productivity metrics.
+- [Kunavo Usage API](https://kunavo.com/docs/usage) - Returns token usage and billed cost by UTC day or hour, optionally by model, for the calling API key only.
 - [OpenAI Usage API](https://developers.openai.com/api/reference/resources/organization/subresources/usage) - Organization usage by model, project, API key and user, from the Admin API.
 - [OpenRouter usage accounting](https://openrouter.ai/docs/cookbook/administration/usage-accounting) - Token counts and cost returned with each request routed through OpenRouter.
 
