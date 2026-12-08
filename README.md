@@ -79,6 +79,7 @@ AI coding agents bill per developer seat or per token. These show who used what.
 
 For companies selling an AI product: what each customer, plan or workflow costs to serve, against what it pays. CloudZero, above, also allocates AI spend to customers.
 
+- [Brello](https://brello.app) - Cost per end user and feature for OpenAI, Anthropic, Google AI Studio and Vertex AI, compared with what each user pays to show margin per customer, with weekly spend reports plus margin and abnormal-usage alerts on paid plans. Not a proxy, and the MIT-licensed SDK sends usage metadata only, never prompts. Those four providers only, no OpenRouter.
 - [Ganivra](https://ganivra.com) - AI cost per customer, plan and workflow, and margin after AI cost, with Stripe revenue. No proxy.
 - [Paid](https://paid.ai) - Pricing, billing and margin tracking for AI agent companies.
 - [Revenium](https://www.revenium.ai) - Transaction-level cost attribution and controls across tokens, APIs and agent workflows, for engineering and finance.
