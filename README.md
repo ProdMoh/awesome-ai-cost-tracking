@@ -98,6 +98,7 @@ Charge customers for tokens, credits or outcomes. These meter usage for invoicin
 
 - [Anthropic pricing](https://claude.com/pricing) - Official Claude API and plan prices.
 - [Artificial Analysis](https://artificialanalysis.ai) - Independent comparison of model quality, price and speed across providers.
+- [Brello AI Model EOL Calendar](https://eol.brello.app) - A change calendar, not a current price list: free, no-login calendar of dated AI model retirements and price changes for OpenAI, Anthropic, Google AI Studio, Vertex AI and OpenRouter, each date linked to the provider's own notice, with .ics and RSS feeds. It gives no per-token prices; dates are shown in UTC.
 - [CIOQuest LLM Cost Calculator](https://cioquest.com/llm-cost-calculator) - Monthly API cost from requests, tokens, cached-input share and retry share, with dated list prices for OpenAI, Anthropic and Google models.
 - [European LLM Price Index](https://standardcompute.com/european-llm-price-index) - Per-provider input and output prices per million tokens for 20 models, with European endpoints marked and the cheapest European option where one exists; not every model has a European rate yet, and a JSON download is included.
 - [Free LLM API Hub](https://freellmapihub.com/) - Open dataset (MIT) of the free tiers and trial credits of LLM API providers, each entry with a check date and a link to the provider's docs, served as a no-auth JSON API, CSV and llms.txt. Free allowances only, no paid list prices or usage tracking.
