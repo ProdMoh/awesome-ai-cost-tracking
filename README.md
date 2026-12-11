@@ -56,6 +56,7 @@ Proxies that sit between your app and the providers. They see every request, so 
 
 Tracing and evaluation tools that also price each call. Best when you already want traces; cost is a by-product.
 
+- [Agent Barn](https://github.com/aai-labs/agent-barn) - Open-source control plane that gives each AI agent its own model key and records per-agent token and spend attribution, so agent costs can be reported by agent and by organization.
 - [Arize Phoenix](https://github.com/Arize-ai/phoenix) - Open-source tracing and evaluation, with token counts and cost per span.
 - [Datadog LLM Observability](https://www.datadoghq.com/products/ai/agent-observability/) - Agent and LLM tracing inside Datadog, with [cost monitoring](https://docs.datadoghq.com/llm_observability/monitoring/cost/).
 - [Langfuse](https://github.com/langfuse/langfuse) - Open-source tracing and evals with [token and cost tracking](https://langfuse.com/docs/observability/features/token-and-cost-tracking) by user, session and trace.
@@ -125,3 +126,4 @@ Charge customers for tokens, credits or outcomes. These meter usage for invoicin
 ## Contributing
 
 Additions and corrections are welcome, including for your own tool. Read the [contributing guide](contributing.md) first.
+
