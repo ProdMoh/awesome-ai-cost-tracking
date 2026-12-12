@@ -110,6 +110,7 @@ Charge customers for tokens, credits or outcomes. These meter usage for invoicin
 
 - [FinOps for AI](https://www.finops.org/wg/finops-for-ai-overview/) - FinOps Foundation overview of where AI spend shows up, practices and KPIs.
 - [OpenTelemetry GenAI semantic conventions](https://github.com/open-telemetry/semantic-conventions-genai) - Standard attribute names for model calls, including token usage, so any backend can price them.
+- [ProdMoh](https://prodmoh.com) - A resource for strategy and product management.
 
 ## Guides
 
