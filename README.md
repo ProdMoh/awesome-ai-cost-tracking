@@ -45,6 +45,7 @@ Pull provider spend into one place, usually next to cloud costs.
 
 Proxies that sit between your app and the providers. They see every request, so they can count cost and stop it at a budget.
 
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - MIT-licensed, self-hosted AI API gateway and token relay in Go and React that meters each customer's token usage, bills it from a prepaid balance, and enforces RPM/TPM limits per key.
 - [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/) - Managed gateway with analytics, caching, rate limits and [cost tracking](https://developers.cloudflare.com/ai-gateway/observability/costs/).
 - [Helicone](https://github.com/Helicone/helicone) - Open-source gateway and observability with [cost tracking](https://docs.helicone.ai/guides/cookbooks/cost-tracking) per user and property.
 - [LiteLLM](https://github.com/BerriAI/litellm) - Open-source gateway for 100+ providers with [spend tracking](https://docs.litellm.ai/docs/proxy/cost_tracking) and [budgets](https://docs.litellm.ai/docs/proxy/users) per key, user and team.
