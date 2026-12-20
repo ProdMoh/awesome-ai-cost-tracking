@@ -103,6 +103,7 @@ Charge customers for tokens, credits or outcomes. These meter usage for invoicin
 - [Free LLM API Hub](https://freellmapihub.com/) - Open dataset (MIT) of the free tiers and trial credits of LLM API providers, each entry with a check date and a link to the provider's docs, served as a no-auth JSON API, CSV and llms.txt. Free allowances only, no paid list prices or usage tracking.
 - [LiteLLM model prices](https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json) - Community-maintained JSON of per-token prices for many models, used by several tools above.
 - [LLM Cost](https://llmcost.tech) - Calculator and free JSON dataset (CC BY 4.0) of official LLM API list prices for 107 models, each with a source link and check date. List prices only, no usage tracking.
+- [MeetNewAI LLM pricing data](https://github.com/meetnewai/data/tree/main/llm-pricing) - Dated CSV and JSONL quotes with a Python example that splits fresh and cached input to estimate a monthly API bill. Filter by `billing=metered` for API rates.
 - [OpenAI pricing](https://developers.openai.com/api/docs/pricing) - Official OpenAI API prices.
 - [tokencost](https://github.com/AgentOps-AI/tokencost) - Python library that estimates the cost of a prompt and completion for 400+ models.
 
