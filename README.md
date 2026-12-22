@@ -122,6 +122,7 @@ Charge customers for tokens, credits or outcomes. These meter usage for invoicin
 ## Templates
 
 - [AI coding chargeback template](https://ganivra.com/templates/ai-coding-chargeback-template.xlsx) - Free spreadsheet to split AI coding spend across teams or clients. *(Ganivra, .xlsx)*
+- [RunMargin free credit budget](https://github.com/jihwankim128/runmargin/blob/main/free-credit-budget.md) - Compares AI signup credit costs, break-even buyers and first-month contribution for two offers. Uses estimated costs and excludes renewals. *(RunMargin, .xlsx)*
 
 ## Contributing
 
