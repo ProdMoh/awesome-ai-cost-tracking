@@ -107,6 +107,7 @@ Charge customers for tokens, credits or outcomes. These meter usage for invoicin
 - [LiteLLM model prices](https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json) - Community-maintained JSON of per-token prices for many models, used by several tools above.
 - [LLM Cost](https://llmcost.tech) - Calculator and free JSON dataset (CC BY 4.0) of official LLM API list prices for 107 models, each with a source link and check date. List prices only, no usage tracking.
 - [OpenAI pricing](https://developers.openai.com/api/docs/pricing) - Official OpenAI API prices.
+- [Tech Meridian Data API](https://techmeridian.news/models/data-api) - Public JSON feed of input and output prices per million tokens, with a source URL, check date and stale flag for each rate. Covers standard uncached text calls.
 - [tokencost](https://github.com/AgentOps-AI/tokencost) - Python library that estimates the cost of a prompt and completion for 400+ models.
 
 ## Standards
