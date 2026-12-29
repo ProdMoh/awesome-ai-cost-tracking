@@ -51,7 +51,7 @@ Proxies that sit between your app and the providers. They see every request, so 
 - [OpenRouter](https://openrouter.ai) - Hosted router across many model providers, with credit limits per key and per-request cost.
 - [Portkey](https://github.com/Portkey-AI/gateway) - Open-source gateway; the hosted product adds [budget limits](https://docs.portkey.ai/docs/product/enterprise-offering/budget-limits).
 - [PiCode AI](https://picode.ai) - One API for Claude, GPT, Gemini and other leading models, with Claude Code and Codex connections, API key management, and usage and cost tracking. Pay-as-you-go.
-- [TheRouter](https://therouter.ai/) - Hosted OpenAI-compatible gateway with [cost tracking, spending limits and budget controls](https://docs.therouter.ai/spend-management/overview) across providers, so one key covers OpenAI, Anthropic, Google and others.- [TheRouter](https://therouter.ai/) - Hosted OpenAI-compatible gateway with [cost tracking, spending limits and budget alerts](https://therouter.ai/docs/guides/overview/auth/byok/) per API key.
+- [TheRouter](https://therouter.ai/) - Hosted OpenAI-compatible gateway with [cost tracking, spending limits and budget alerts](https://therouter.ai/docs/guides/overview/auth/byok/) per API key.
 
 ## LLM monitoring with cost tracking
 
