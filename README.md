@@ -26,6 +26,7 @@ Tools are listed alphabetically within each section. Descriptions say what each 
 
 The source data. Everything else in this list builds on these or on request-level logs.
 
+- [Ace Data Cloud Usage Aggregate API](https://docs.acedata.cloud/en/guides/platform/platform_usage_aggregate) - Aggregates request counts and deducted quota by day and API over the last 60 days, with optional model breakdown.
 - [Anthropic Usage and Cost Analytics API](https://platform.claude.com/docs/en/manage-claude/usage-cost-analytics-api) - Token usage and cost for a Claude Console or Claude Enterprise organization, by model, workspace, API key and user.
 - [Claude Code Analytics API](https://platform.claude.com/docs/en/manage-claude/claude-code-analytics-api) - Admin API for an organization's Claude Code usage and productivity metrics.
 - [Kunavo Usage API](https://kunavo.com/docs/usage) - Returns token usage and billed cost by UTC day or hour, optionally by model, for the calling API key only.
