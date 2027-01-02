@@ -26,6 +26,7 @@ Tools are listed alphabetically within each section. Descriptions say what each 
 
 The source data. Everything else in this list builds on these or on request-level logs.
 
+- [Ace Data Cloud Usage Aggregate API](https://docs.acedata.cloud/en/guides/platform/platform_usage_aggregate) - Aggregates request counts and deducted quota by day and API over the last 60 days, with optional model breakdown.
 - [Anthropic Usage and Cost Analytics API](https://platform.claude.com/docs/en/manage-claude/usage-cost-analytics-api) - Token usage and cost for a Claude Console or Claude Enterprise organization, by model, workspace, API key and user.
 - [Claude Code Analytics API](https://platform.claude.com/docs/en/manage-claude/claude-code-analytics-api) - Admin API for an organization's Claude Code usage and productivity metrics.
 - [Kunavo Usage API](https://kunavo.com/docs/usage) - Returns token usage and billed cost by UTC day or hour, optionally by model, for the calling API key only.
@@ -39,12 +40,14 @@ Pull provider spend into one place, usually next to cloud costs.
 - [CloudZero](https://www.cloudzero.com) - Cloud and AI cost platform that allocates spend to the customers, products and teams it serves.
 - [Griffin](https://griffin.app) - SDK that wraps each AI client's fetch and records the cost of every call by use case, model and provider, with a daily spend email; it can also replay recent calls on cheaper models and route only the use cases that held quality ([docs](https://griffin.app/docs/)). Routing goes through your own OpenRouter key; the hosted service is not open source.
 - [KeyBark](https://keybark.com/) - Reads spend for OpenAI, Anthropic and OpenRouter API keys from each provider's own usage and cost data and emails when a daily or monthly threshold is crossed or spend jumps above its 7-day average. Needs an organization admin key for OpenAI and Anthropic. Alerts only, doesn't enforce limits.
+- [QuotaRail](https://quotarail.ai/us/) - Tracks OpenAI, Anthropic and Gemini API costs by provider and teammate. Sends budget alerts by email or Slack but does not block requests.
 - [Vantage](https://www.vantage.sh) - Cloud cost platform with [Anthropic](https://docs.vantage.sh/connecting_anthropic) and [OpenAI](https://docs.vantage.sh/connecting_openai) connectors, including Claude.ai and Codex usage.
 
 ## LLM gateways with spend limits
 
 Proxies that sit between your app and the providers. They see every request, so they can count cost and stop it at a budget.
 
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - MIT-licensed, self-hosted AI API gateway and token relay in Go and React that meters each customer's token usage, bills it from a prepaid balance, and enforces RPM/TPM limits per key.
 - [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/) - Managed gateway with analytics, caching, rate limits and [cost tracking](https://developers.cloudflare.com/ai-gateway/observability/costs/).
 - [Helicone](https://github.com/Helicone/helicone) - Open-source gateway and observability with [cost tracking](https://docs.helicone.ai/guides/cookbooks/cost-tracking) per user and property.
 - [LiteLLM](https://github.com/BerriAI/litellm) - Open-source gateway for 100+ providers with [spend tracking](https://docs.litellm.ai/docs/proxy/cost_tracking) and [budgets](https://docs.litellm.ai/docs/proxy/users) per key, user and team.
@@ -107,6 +110,7 @@ Charge customers for tokens, credits or outcomes. These meter usage for invoicin
 - [MartLLM](https://martllm.com) - Marketplace that lists per-offer input and output prices per million tokens next to the model maker's list rate, with a public models endpoint that returns current prices. Vendor entry.
 - [LiteLLM model prices](https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json) - Community-maintained JSON of per-token prices for many models, used by several tools above.
 - [LLM Cost](https://llmcost.tech) - Calculator and free JSON dataset (CC BY 4.0) of official LLM API list prices for 107 models, each with a source link and check date. List prices only, no usage tracking.
+- [MeetNewAI LLM pricing data](https://github.com/meetnewai/data/tree/main/llm-pricing) - Dated CSV and JSONL quotes with a Python example that splits fresh and cached input to estimate a monthly API bill. Filter by `billing=metered` for API rates.
 - [OpenAI pricing](https://developers.openai.com/api/docs/pricing) - Official OpenAI API prices.
 - [tokencost](https://github.com/AgentOps-AI/tokencost) - Python library that estimates the cost of a prompt and completion for 400+ models.
 
